@@ -1,0 +1,1346 @@
+{
+ "source": "https://korzinka.uz/catalog/super-prices-of-the-week",
+ "fetchedAt": "2026-12-15T05:52:49.424Z",
+ "period": {
+  "from": "2026-12-10",
+  "to": "2026-12-16"
+ },
+ "catalog": {
+  "id": 237,
+  "title": "Bayram kayfiyatini hozirdan boshlang!",
+  "start": "2026-12-02",
+  "end": "2026-12-15"
+ },
+ "superPrices": [
+  {
+   "id": 122044,
+   "uz": "Kivi Eron, kg",
+   "ru": "Киви Иран, вес",
+   "price": 17990,
+   "old": 24990,
+   "tag": "-28%",
+   "unit": "kg",
+   "weight": "1кг",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Hafta foydasi"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33245f618.png"
+  },
+  {
+   "id": 122045,
+   "uz": "Kartoshka Gala Qozog'iston, kg",
+   "ru": "Картофель Гала Казахстан, вес",
+   "price": 5990,
+   "old": 7490,
+   "tag": "-20%",
+   "unit": "kg",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Hafta foydasi"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332460ac4.png"
+  },
+  {
+   "id": 122046,
+   "uz": "Tovuq boldiri AF, kg",
+   "ru": "AF_Куры Голень, вес",
+   "price": 29890,
+   "old": 37390,
+   "tag": "-20%",
+   "unit": "kg",
+   "weight": "1кг",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Hafta foydasi"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332461f86.png"
+  },
+  {
+   "id": 122047,
+   "uz": "Ichimlik Coca Cola p/b, 1L",
+   "ru": "Напиток Coca Cola п/б 1л",
+   "price": 12490,
+   "old": 12490,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": "1л",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisiga 32% chegirma"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332463291.png"
+  },
+  {
+   "id": 122048,
+   "uz": "Ichimlik Fanta Orange p/b, 1L",
+   "ru": "Напиток Fanta Orange п/б 1л",
+   "price": 12490,
+   "old": 12490,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": "1л",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisiga 32% chegirma"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3324643bd.png"
+  },
+  {
+   "id": 122049,
+   "uz": "Ichimlik Sprite p/b, 1L",
+   "ru": "Напиток Sprite п/б 1л",
+   "price": 12490,
+   "old": 12490,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": "1л",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisiga 32% chegirma"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246547e.png"
+  },
+  {
+   "id": 122050,
+   "uz": "Напиток Sprite мохито 1л",
+   "ru": "Напиток Sprite мохито 1л",
+   "price": 12490,
+   "old": 12490,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": "1 л",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisiga 32% chegirma"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332466515.png"
+  },
+  {
+   "id": 122051,
+   "uz": "Suv gazsiz Bonaqua Still PET 500ml",
+   "ru": "Вода без газа Bonaqua Still п/б 500мл",
+   "price": 3590,
+   "old": 3590,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "3 ta xaridda 1 tasi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3324674c9.png"
+  },
+  {
+   "id": 122052,
+   "uz": "Suv gazlangan Bonaqua p/b, 500ml",
+   "ru": "Вода с газом Bonaqua п/б 500мл",
+   "price": 3590,
+   "old": 3590,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "3 ta xaridda 1 tasi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332468707.png"
+  },
+  {
+   "id": 122053,
+   "uz": "Ananas halqalari 365 kun to'g'. 580ml",
+   "ru": "АНАНАС РЕЗАНЫЕ КОЛЬЦАМИ 365 kun 580МЛ",
+   "price": 19990,
+   "old": 25990,
+   "tag": "-23%",
+   "unit": "dona",
+   "weight": "580мл",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3324697e0.png"
+  },
+  {
+   "id": 122054,
+   "uz": "Ananas donalari 365 kun siropda 580ml",
+   "ru": "АНАНАС В СИРОПЕ КУСОЧКАМИ 365 kun 580МЛ",
+   "price": 19990,
+   "old": 25990,
+   "tag": "-23%",
+   "unit": "dona",
+   "weight": "580мл",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246a8c0.png"
+  },
+  {
+   "id": 122055,
+   "uz": "Chuchvara Musa mol go'shtidan 500g",
+   "ru": "Пельмени Musa из говядины 500г",
+   "price": 24990,
+   "old": 29890,
+   "tag": "-16%",
+   "unit": "dona",
+   "weight": "500г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246b9d9.png"
+  },
+  {
+   "id": 122056,
+   "uz": "Choy Tess Lime ko'k 1,5g*25",
+   "ru": "Tess чай Lime зеленый 1,5гр*25",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,5гр*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246cbae.png"
+  },
+  {
+   "id": 122057,
+   "uz": "Choy Tess Flirt ko'k 1,5g*25",
+   "ru": "Tess чай Flirt зеленый 1,5гр*25",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,5гр*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246dcc3.png"
+  },
+  {
+   "id": 122058,
+   "uz": "Choy Tess Style ko'k 25pak",
+   "ru": "Tess чай Style зелёный 25 пак.",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,5гр*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246eb81.png"
+  },
+  {
+   "id": 122059,
+   "uz": "Choy Tess Pleasure qora 1,5g*25",
+   "ru": "Tess чай Pleasure черный 1,5гр*25",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,5г*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33246fba6.png"
+  },
+  {
+   "id": 122060,
+   "uz": "Choy Tess Earl Grey qora 1,8g*25",
+   "ru": "Tess чай Earl Grey черный 1,8гр*25",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,8г*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332470c47.png"
+  },
+  {
+   "id": 122061,
+   "uz": "Choy Tess Sunrise qora 1,8g*25",
+   "ru": "Tess чай Sunrise чёрный 1,8гр*25",
+   "price": 14990,
+   "old": 20990,
+   "tag": "-28%",
+   "unit": "dona",
+   "weight": "1,8г*25",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332471c3c.png"
+  },
+  {
+   "id": 122062,
+   "uz": "Pechenye \"Юбилейное\" an'anaviy 403g",
+   "ru": "Печенье Юбилейное традиционное 403г*",
+   "price": 14990,
+   "old": 19990,
+   "tag": "-25%",
+   "unit": "dona",
+   "weight": "403г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332472e16.png"
+  },
+  {
+   "id": 122063,
+   "uz": "Паста ореховая Millennium Very Peri с фундуком 360г",
+   "ru": "Паста ореховая Millennium Very Peri с фундуком 360г",
+   "price": 39990,
+   "old": 59990,
+   "tag": "-33%",
+   "unit": "dona",
+   "weight": "360г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332474401.png"
+  },
+  {
+   "id": 122064,
+   "uz": "Kungaboqar yog'i \"Oлейна\" 1L",
+   "ru": "Масло Олейна подсолнечное 1л",
+   "price": 22490,
+   "old": 28390,
+   "tag": "-20%",
+   "unit": "dona",
+   "weight": "1 л",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332475421.png"
+  },
+  {
+   "id": 122065,
+   "uz": "Q/K Rozmetov \"Экстра\" 700g±20",
+   "ru": "ROZMETOV_В/К_Экстра 700гр±20гр",
+   "price": 75990,
+   "old": 99990,
+   "tag": "-24%",
+   "unit": "dona",
+   "weight": "700г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a332476181.png"
+  },
+  {
+   "id": 122066,
+   "uz": "Margarin Shedroye Leto qatlama 82%, 250g",
+   "ru": "Маргарин Щедрое Лето слоёное 82%, 250г",
+   "price": 12490,
+   "old": 12490,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a33247705e.png"
+  },
+  {
+   "id": 122067,
+   "uz": "Pishloq Belovej. yar/qat. Rossiya kg.",
+   "ru": "Сыр Беловежские полут.Российский вес",
+   "price": 89990,
+   "old": 128890,
+   "tag": "-30%",
+   "unit": "kg",
+   "weight": "1 кг",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/image-sources/2026/12/small_6b1a33275911b.png"
+  },
+  {
+   "id": 122068,
+   "uz": "Yogurt Musaffo olcha 1,5%, 270g",
+   "ru": "Йогурт Musaffo вишня 1,5%, 270г",
+   "price": 11990,
+   "old": 11990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Uchinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327d52df.png"
+  },
+  {
+   "id": 122069,
+   "uz": "Yogurt Musaffo shaftoli 1,5%, 270g",
+   "ru": "Йогурт Musaffo персик 1,5%,270г",
+   "price": 11990,
+   "old": 11990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Uchinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327d6767.png"
+  },
+  {
+   "id": 122070,
+   "uz": "Yogurt Musaffo qulupnay 1,5%, 270g",
+   "ru": "Йогурт Musaffo клубника 1,5%, 270г",
+   "price": 11990,
+   "old": 11990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Uchinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327d7950.png"
+  },
+  {
+   "id": 122071,
+   "uz": "Yogurt Musaffo banan 1,5%, 270g",
+   "ru": "Йогурт Musaffo банан 1,5%, 270г",
+   "price": 11990,
+   "old": 11990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Uchinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327d89b1.png"
+  },
+  {
+   "id": 122072,
+   "uz": "Yogurt Musaffo ananas 1,5%, 270g",
+   "ru": "Йогурт Musaffo ананас 1,5%,270г",
+   "price": 11990,
+   "old": 11990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": null,
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Uchinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327d9b1f.png"
+  },
+  {
+   "id": 122073,
+   "uz": "Bolalar tagliklari Perla Natural 4 46ta",
+   "ru": "Подгузники детские Perla Natural 4 46шт",
+   "price": 79990,
+   "old": 109990,
+   "tag": "-27%",
+   "unit": "dona",
+   "weight": "46шт",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327dad2a.png"
+  },
+  {
+   "id": 122074,
+   "uz": "Bolalar tagliklari Perla Natural 5 38ta",
+   "ru": "Подгузники детские Perla Natural 5 38шт",
+   "price": 79990,
+   "old": 109990,
+   "tag": "-27%",
+   "unit": "dona",
+   "weight": "Assortimentda",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327dbd63.png"
+  },
+  {
+   "id": 122075,
+   "uz": "Guruch 365 kun Lazer 900g",
+   "ru": "Рис Lazer 365 kun 900г",
+   "price": 14990,
+   "old": 18990,
+   "tag": "-21%",
+   "unit": "dona",
+   "weight": "900г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327dce67.png"
+  },
+  {
+   "id": 122076,
+   "uz": "Kislorod.oqartir.BAVI xlorsiz 300g",
+   "ru": "Кислород.отбелив.BAVI без хлора 350г",
+   "price": 26990,
+   "old": 42990,
+   "tag": "-37%",
+   "unit": "dona",
+   "weight": "350г",
+   "promo": [
+    "10.12.2026-16.12.2026"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327de126.png"
+  },
+  {
+   "id": 122077,
+   "uz": "Salfetka 365 kun 27x27 100dona",
+   "ru": "САЛФЕТКИ 365 kun 27Х27 100ШТ",
+   "price": 8990,
+   "old": 8990,
+   "tag": "Super narx",
+   "unit": "dona",
+   "weight": "27х27 100шт",
+   "promo": [
+    "10.12.2026-16.12.2026",
+    "Ikkinchisi bepul"
+   ],
+   "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/12/small_6b1a3327df02d.png"
+  }
+ ],
+ "produce": [
+  {
+   "catalog": 31,
+   "group": 186,
+   "items": [
+    {
+     "id": 114245,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c6893a02.png"
+    },
+    {
+     "id": 114246,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2390,
+     "old": 2390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c689526b.png"
+    },
+    {
+     "id": 114247,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 9990,
+     "old": 9990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c6896591.png"
+    },
+    {
+     "id": 114248,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 9390,
+     "old": 9390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c6897661.png"
+    },
+    {
+     "id": 114259,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18390,
+     "old": 18390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c68a1fef.png"
+    },
+    {
+     "id": 114260,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 20890,
+     "old": 20890,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf2c68a2ebc.png"
+    }
+   ]
+  },
+  {
+   "catalog": 32,
+   "group": 187,
+   "items": [
+    {
+     "id": 115939,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691342bd6.png"
+    },
+    {
+     "id": 115940,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2990,
+     "old": 2990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691343d19.png"
+    },
+    {
+     "id": 115941,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 7990,
+     "old": 7990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691344bc8.png"
+    },
+    {
+     "id": 115942,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 9990,
+     "old": 9990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691345baa.png"
+    },
+    {
+     "id": 115953,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18390,
+     "old": 18390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691350f96.png"
+    },
+    {
+     "id": 115954,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 20990,
+     "old": 20990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac6691351ece.png"
+    }
+   ]
+  },
+  {
+   "catalog": 34,
+   "group": 189,
+   "items": [
+    {
+     "id": 114381,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f37b22.png"
+    },
+    {
+     "id": 114382,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 3390,
+     "old": 3390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f38ccf.png"
+    },
+    {
+     "id": 114383,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 6990,
+     "old": 6990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f39db3.png"
+    },
+    {
+     "id": 114384,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8990,
+     "old": 8990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f3b3e9.png"
+    },
+    {
+     "id": 114395,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18390,
+     "old": 18390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f46fc7.png"
+    },
+    {
+     "id": 114396,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 13990,
+     "old": 13990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6abf3a5f47fcd.png"
+    }
+   ]
+  },
+  {
+   "catalog": 38,
+   "group": 202,
+   "items": [
+    {
+     "id": 116170,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa3254.png"
+    },
+    {
+     "id": 116171,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 3490,
+     "old": 3490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa4510.png"
+    },
+    {
+     "id": 116172,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 9990,
+     "old": 9990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa5444.png"
+    },
+    {
+     "id": 116173,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 13990,
+     "old": 13990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa641d.png"
+    },
+    {
+     "id": 116174,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18490,
+     "old": 18490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa7059.png"
+    },
+    {
+     "id": 116175,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 20990,
+     "old": 20990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac685eaa7d13.png"
+    }
+   ]
+  },
+  {
+   "catalog": 39,
+   "group": 206,
+   "items": [
+    {
+     "id": 116075,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa58b4e4.png"
+    },
+    {
+     "id": 116076,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2790,
+     "old": 2790,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa58cf88.png"
+    },
+    {
+     "id": 116077,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 5790,
+     "old": 5790,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa58e441.png"
+    },
+    {
+     "id": 116078,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8190,
+     "old": 8190,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa58fc78.png"
+    },
+    {
+     "id": 116089,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18390,
+     "old": 18390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa59bda8.png"
+    },
+    {
+     "id": 116090,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 13190,
+     "old": 13190,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac67fa59d1f6.png"
+    }
+   ]
+  },
+  {
+   "catalog": 40,
+   "group": 207,
+   "items": [
+    {
+     "id": 116422,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a453ac.png"
+    },
+    {
+     "id": 116423,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2990,
+     "old": 2990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a46397.png"
+    },
+    {
+     "id": 116424,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 6490,
+     "old": 6490,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a470c1.png"
+    },
+    {
+     "id": 116425,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8490,
+     "old": 8490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a47ee0.png"
+    },
+    {
+     "id": 116426,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18390,
+     "old": 18390,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a48b96.png"
+    },
+    {
+     "id": 116427,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 17990,
+     "old": 17990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac7116a49810.png"
+    }
+   ]
+  },
+  {
+   "catalog": 44,
+   "group": 232,
+   "items": [
+    {
+     "id": 116428,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317afb47.png"
+    },
+    {
+     "id": 116429,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2990,
+     "old": 2990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317b11da.png"
+    },
+    {
+     "id": 116430,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 6490,
+     "old": 6490,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317b26bf.png"
+    },
+    {
+     "id": 116431,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8490,
+     "old": 8490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317b3b50.png"
+    },
+    {
+     "id": 116432,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18490,
+     "old": 18490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317b4d0e.png"
+    },
+    {
+     "id": 116433,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 17990,
+     "old": 17990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71317b5ea0.png"
+    }
+   ]
+  },
+  {
+   "catalog": 51,
+   "group": 307,
+   "items": [
+    {
+     "id": 116554,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f606e22.png"
+    },
+    {
+     "id": 116555,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2990,
+     "old": 2990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f608054.png"
+    },
+    {
+     "id": 116556,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 6490,
+     "old": 6490,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f60915d.png"
+    },
+    {
+     "id": 116557,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8490,
+     "old": 8490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f60a089.png"
+    },
+    {
+     "id": 116558,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 17990,
+     "old": 17990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f60ae30.png"
+    },
+    {
+     "id": 116559,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 17990,
+     "old": 17990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac714f60bc6f.png"
+    }
+   ]
+  },
+  {
+   "catalog": 136,
+   "group": 1490,
+   "items": [
+    {
+     "id": 116680,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5ab6fd.png"
+    },
+    {
+     "id": 116681,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 2990,
+     "old": 2990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5ac6d7.png"
+    },
+    {
+     "id": 116682,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 6490,
+     "old": 6490,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5ad403.png"
+    },
+    {
+     "id": 116683,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 8490,
+     "old": 8490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5ae2b1.png"
+    },
+    {
+     "id": 116684,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18290,
+     "old": 18290,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5aee8a.png"
+    },
+    {
+     "id": 116685,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 17990,
+     "old": 17990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac716e5afab4.png"
+    }
+   ]
+  },
+  {
+   "catalog": 243,
+   "group": 1048,
+   "items": [
+    {
+     "id": 116806,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасованный 365 kun, 3 кг*",
+     "price": 13500,
+     "old": 13500,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6ad3ea.png"
+    },
+    {
+     "id": 116807,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный,вес",
+     "price": 3990,
+     "old": 3990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6ae817.png"
+    },
+    {
+     "id": 116808,
+     "uz": "Bodring , kg",
+     "ru": "ОГУРЦЫ , ВЕС",
+     "price": 9990,
+     "old": 9990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6af956.png"
+    },
+    {
+     "id": 116809,
+     "uz": "Pomidor qizil dala Oʻzb, kg",
+     "ru": "Помидоры красные дала Узб, вес",
+     "price": 9990,
+     "old": 9990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6b0c9e.png"
+    },
+    {
+     "id": 116810,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 18990,
+     "old": 18990,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6b1de3.png"
+    },
+    {
+     "id": 116811,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. Шт",
+     "price": 14990,
+     "old": 14990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/10/small_6ac71ca6b2bed.png"
+    }
+   ]
+  },
+  {
+   "catalog": 256,
+   "group": 1139,
+   "items": [
+    {
+     "id": 113026,
+     "uz": "Kartoshka sariq tortilgan 365 kun 3kg",
+     "ru": "Картофель жёлтый фасован.365 kun 3кг",
+     "price": 18990,
+     "old": 18990,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "4500 - 1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/9/small_6ab615a2d1272.png"
+    },
+    {
+     "id": 113028,
+     "uz": "Yumaloq piyoz tortilgan Oʻzb, kg",
+     "ru": "Лук репчатый фасованный Узб,вес",
+     "price": 4290,
+     "old": 4290,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [
+      "true"
+     ],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/9/small_6ab615a3184de.png"
+    },
+    {
+     "id": 113031,
+     "uz": "Banan Ekvador, kg",
+     "ru": "Бананы Эквадор, вес",
+     "price": 19490,
+     "old": 19490,
+     "tag": "Super narx",
+     "unit": "kg",
+     "weight": "1кг",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/9/small_6ab615a373754.png"
+    },
+    {
+     "id": 113032,
+     "uz": "Tarvuz Kichkina Oʻzb, dona",
+     "ru": "Арбуз маленький  Узб. шт",
+     "price": 25890,
+     "old": 25890,
+     "tag": "Super narx",
+     "unit": "dona",
+     "weight": "шт",
+     "promo": [],
+     "img": "https://catalog.korzinka.uz/storage/catalog-products/2026/9/small_6ab615a3940a3.png"
+    }
+   ]
+  }
+ ]
+}
